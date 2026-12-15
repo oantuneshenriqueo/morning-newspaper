@@ -416,6 +416,8 @@ MONTHS = {  # (lowercase names, accents kept) → month number; English needs a 
                                    "setembro", "outubro", "novembro", "dezembro"], 1)},
     **{m: i for i, m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
                                    "septiembre", "octubre", "noviembre", "diciembre"], 1)},
+    **{m: i for i, m in enumerate(["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
+                                   "settembre", "ottobre", "novembre", "dicembre"], 1)},
 }
 MONTHS_EN = {m: i for i, m in enumerate(["January", "February", "March", "April", "", "June", "July", "August",
                                          "September", "October", "November", "December"], 1) if m}

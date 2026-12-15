@@ -4,13 +4,13 @@
 
 A Claude skill that delivers a **personal retro morning newspaper**: your agenda, the emails waiting for your reply, the weather and the news you care about, laid out like a 1980s–90s printed daily. Every edition is kept at a private **newsstand** page, so you can flip back through past days.
 
-The default name follows your language (**Morning Newspaper** in English, **O Jornal Matinal** in Portuguese, **El Diario Matinal** in Spanish). Rename it to anything you like during setup.
+The default name follows your language (**Morning Newspaper** in English, **O Jornal Matinal** in Portuguese, **El Diario Matinal** in Spanish, **Il Giornale del Mattino** in Italian). Rename it to anything you like during setup.
 
 <p align="center"><img src="docs/example.png" alt="Example edition with fictional content" width="360"></p>
 
 ## Features
 
-- **Speaks your language.** The repository is in English, but the newspaper, the setup questions and Claude's replies follow the reader's language. English, Brazilian Portuguese and Spanish labels ship with the skill. For any other language, Claude translates the labels during setup.
+- **Speaks your language.** The repository is in English, but the newspaper, the setup questions and Claude's replies follow the reader's language. English, Brazilian Portuguese, Spanish and Italian labels ship with the skill. For any other language, Claude translates the labels during setup.
 - **Your sections, your sources.** Technology, local news, finance, games or anything else. Each section has its own search queries, optional RSS feeds and a layout (wide, half-width pair or single box). After the first edition Claude can find your outlets' own feeds, which bring stories with a summary.
 - **Stories with substance.** For the first candidates of each section that came with only a title, the script reads the opening of the story's own page, so the text tells what happened instead of rewording the headline. A story that still has only its title goes to the "In brief" column, one line with its source.
 - **Knows your region.** The local section knows which towns, villages and districts are near you and how far, from your country's statistics office when the skill has a provider for it (Brazil: IBGE) or from GeoNames, built once by the script with no population cut.
@@ -68,7 +68,7 @@ morning-newspaper/            the skill (this folder is what goes in the zip)
   references/                 setup, writing rules, JSON format, newsstand, style, permissions
   assets/edition.html         edition template
   assets/archive.html         newsstand page
-  assets/i18n/*.json          UI labels (en, pt-BR, es)
+  assets/i18n/*.json          UI labels (en, pt-BR, es, it)
 .claude-plugin/marketplace.json  plugin marketplace (points to the skill folder at the latest release tag)
 dist/morning-newspaper.zip    development build (may be ahead of the latest release)
 build-zip.sh                  rebuilds the zip
