@@ -4,7 +4,7 @@
 
 A Claude skill that delivers a **personal retro morning newspaper**: your agenda, the emails waiting for your reply, the weather and the news you care about, laid out like a 1980s–90s printed daily. Every edition is kept at a private **newsstand** page, so you can flip back through past days.
 
-The default name follows your language (**Morning Newspaper** in English, **O Jornal Matinal** in Portuguese, **El Diario Matinal** in Spanish, **Il Giornale del Mattino** in Italian, **朝刊** in Japanese). Rename it to anything you like during setup.
+The default name follows your language (**Morning Newspaper** in English, **O Jornal Matinal** in Portuguese, **El Diario Matinal** in Spanish, **Il Giornale del Mattino** in Italian, **あかつき新報** in Japanese). Rename it to anything you like during setup.
 
 <p align="center"><img src="docs/example.png" alt="Example edition with fictional content" width="360"></p>
 
